@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="JS/Coversores.js"></script>
+    <title>Conversores</title>
+</head>
+<body>
+    <center>
+        <form name="frm_Temp">
+            <table border="1px">
+                <tr>
+                    <th>Temperatura</th>
+                    <th>Escala</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="txt_Cels"></td>
+
+                    <td>
+                        <select name="cmb_Esca" id="">
+                            <option value="1">Fahrenheit</option>
+                            <option value="2">Celsius</option>
+                            <option value="3">Kelvin</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="txt_Res"></td>
+                    <td><input type="text" name="txt_Esca"></td>
+                </tr>
+                <tr>
+                    <td><input type="reset"></td>
+                    <td><input type="button" value="Calcular" onclick="Calcular();"></td>
+
+                </tr>
+            </table>
+        </form>
+    </center>
+</body>
+</html>
